@@ -1,12 +1,12 @@
-# Context Prompt Builder
+# Prompt Pilot
 
 Build, save and manage context-aware prompts from files and editor selections inside VS Code.
 
 ## Commands
 
-- `Context Prompt: Open` — Open the Context Prompt Builder webview.
-- `Context Prompt: Add File to Prompt Context` — Add a file from the Explorer to the builder.
-- `Context Prompt: Add Selection to Prompt Context` — Add the current editor selection to the builder.
+- `Prompt Pilot: Open` — Open the Prompt Pilot webview.
+- `Prompt Pilot: Add File to Prompt Pilot` — Add a file from the Explorer to the builder.
+- `Prompt Pilot: Add Selection to Prompt Pilot` — Add the current editor selection to the builder.
 
 ## Development
 

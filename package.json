@@ -1,7 +1,7 @@
 {
-  "name": "context-prompt-builder",
-  "displayName": "Context Prompt Builder",
-  "publisher": "Ron Ben Shimol",
+  "name": "prompt-pilot",
+  "displayName": "Prompt Pilot",
+  "publisher": "RonBS",
   "version": "0.0.1",
   "description": "Build, save and manage context-aware prompts from files and editor selections.",
   "engines": {
@@ -36,22 +36,22 @@
   ],
   "repository": {
     "type": "git",
-    "url": "https://github.com/your-name/context-prompt-builder"
+    "url": "https://github.com/ronbenshimol/prompt-pilot.git"
   },
   "license": "MIT",
   "contributes": {
     "commands": [
       {
         "command": "contextPrompt.open",
-        "title": "Open Context Prompt Builder"
+        "title": "Open Prompt Pilot"
       },
       {
         "command": "contextPrompt.addFileFromExplorer",
-        "title": "Add File to Prompt Context"
+        "title": "Add File to Prompt Pilot"
       },
       {
         "command": "contextPrompt.addSelection",
-        "title": "Add Selection to Prompt Context"
+        "title": "Add Selection to Prompt Pilot"
       }
     ],
     "menus": {
