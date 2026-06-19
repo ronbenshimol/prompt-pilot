@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline' https:; script-src 'unsafe-inline' https:;">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="{{styleUri}}">
+    <title>Context Prompt Builder</title>
+  </head>
+  <body>
+    <div class="container">
+      <header class="header">
+        <div class="title">Context Prompt Builder</div>
+        <div class="prompt-controls">
+          <span id="promptNameDisplay" class="prompt-name-display">Prompt</span>
+          <button id="editNameBtn" class="icon-btn" title="Edit prompt name">✎</button>
+        </div>
+        <div class="actions">
+          <button id="historyBtn" class="btn">History</button>
+          <button id="copyBtn" class="btn">Copy Prompt</button>
+        </div>
+      </header>
+
+      <main class="main">
+        <aside class="sidebar" id="itemsList">
+          <div class="sidebar-header">Items</div>
+          <div class="items"></div>
+        </aside>
+
+        <section class="content">
+          <div class="preview-toolbar">
+            <div class="meta">Prompt Preview</div>
+            <div class="toolbar-actions">
+              <button id="toggleMetaBtn" class="btn">Hide snippet info</button>
+              <button id="toggleViewBtn" class="btn">View raw</button>
+              <span id="tokenCount">0 tokens</span>
+            </div>
+          </div>
+          <div id="previewContainer" class="preview-container" role="region" aria-label="Prompt preview"></div>
+        </section>
+      </main>
+    </div>
+
+    <div id="historyModal" class="modal">
+      <div class="modal-content">
+        <div class="modal-header">
+          <div class="modal-title">Prompt History</div>
+          <button id="closeHistoryBtn" class="modal-close">✕</button>
+        </div>
+        <div id="historyList" class="history-list"></div>
+        <div class="modal-actions">
+          <button id="closeHistoryActionBtn" class="btn">Close</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="renameModal" class="modal">
+      <div class="modal-content">
+        <div class="modal-header">
+          <div class="modal-title">Rename Prompt</div>
+          <button id="closeRenameBtn" class="modal-close">✕</button>
+        </div>
+        <input id="renameInput" class="prompt-name-input" placeholder="Enter prompt name..." />
+        <div class="modal-actions">
+          <button id="cancelRenameBtn" class="btn">Cancel</button>
+          <button id="saveRenameBtn" class="btn">Save</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="instructionModal" class="modal">
+      <div class="modal-content">
+        <div class="modal-header">
+          <div class="modal-title">Add Instruction</div>
+          <button id="closeModalBtn" class="modal-close">✕</button>
+        </div>
+        <textarea id="instructionInput" class="instruction-input" placeholder="Enter instruction to add between code snippets..."></textarea>
+        <div class="modal-actions">
+          <button id="cancelBtn" class="btn">Cancel</button>
+          <button id="addInstructionBtn" class="btn">Add</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="{{scriptUri}}"></script>
+  </body>
+</html>

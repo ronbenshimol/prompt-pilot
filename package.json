@@ -1,0 +1,73 @@
+{
+  "name": "context-prompt-builder",
+  "displayName": "Context Prompt Builder",
+  "publisher": "Ron Ben Shimol",
+  "version": "0.0.1",
+  "description": "Build, save and manage context-aware prompts from files and editor selections.",
+  "engines": {
+    "vscode": "^1.60.0"
+  },
+  "activationEvents": [
+    "onCommand:contextPrompt.open",
+    "onCommand:contextPrompt.addFileFromExplorer",
+    "onCommand:contextPrompt.addSelection"
+  ],
+  "main": "./out/extension.js",
+  "scripts": {
+    "compile": "tsc -p .",
+    "watch": "tsc -w -p .",
+    "package": "vsce package",
+    "publish": "vsce publish"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "@types/vscode": "^1.90.0",
+    "@types/node": "^20.0.0"
+  },
+  "icon": "media/icon.png",
+  "categories": [
+    "Other"
+  ],
+  "keywords": [
+    "prompt",
+    "context",
+    "copilot",
+    "ai"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-name/context-prompt-builder"
+  },
+  "license": "MIT",
+  "contributes": {
+    "commands": [
+      {
+        "command": "contextPrompt.open",
+        "title": "Open Context Prompt Builder"
+      },
+      {
+        "command": "contextPrompt.addFileFromExplorer",
+        "title": "Add File to Prompt Context"
+      },
+      {
+        "command": "contextPrompt.addSelection",
+        "title": "Add Selection to Prompt Context"
+      }
+    ],
+    "menus": {
+      "explorer/context": [
+        {
+          "command": "contextPrompt.addFileFromExplorer",
+          "group": "navigation@9"
+        }
+      ],
+      "editor/context": [
+        {
+          "command": "contextPrompt.addSelection",
+          "group": "navigation@9",
+          "when": "editorHasSelection"
+        }
+      ]
+    }
+  }
+}
